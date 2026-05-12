@@ -1,0 +1,15 @@
+# Update "path" to your dataset root on Ubuntu.
+# Expected YOLO layout:
+# dataset/
+#   images/train/*.jpg
+#   images/val/*.jpg
+#   labels/train/*.txt
+#   labels/val/*.txt
+path: /home/ubuntu/datasets/sow_piglet
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: udder
+  1: piglet
